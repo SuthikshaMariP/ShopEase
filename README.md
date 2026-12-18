@@ -4,7 +4,8 @@ ShopEase is a responsive and interactive online shopping website built using HTM
 
 ## 🌐 Live Demo
 
-**Live Website:** ADD_YOUR_GITHUB_PAGES_LINK_HERE
+**Live Website:** https://suthikshamarip.github.io/ShopEase/
+
 
 ## ✨ Features
 
